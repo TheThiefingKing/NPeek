@@ -25,7 +25,7 @@ NPeek is a Chrome extension that helps NTSC students review their test performan
 NPeek is distributed here as source files because it is not being installed from the Chrome Web Store. You will need to load the extension once through Chrome's Developer mode.
 
 1. Open this GitHub repository.
-2. Click **Code** and then **Download ZIP**.
+2. Click **Releases** and then download the latest **.ZIP**.
 3. Extract the downloaded ZIP completely. Do not try to load the ZIP file itself.
 4. Open Chrome and go to **`chrome://extensions`**. (or **[YourBrowserName]://extensions**)
 5. Turn on **Developer mode** using the switch near the top-right corner.
