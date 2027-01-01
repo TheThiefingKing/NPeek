@@ -42,21 +42,6 @@ You might have to pin NPeek to your toolbar if it does not automaticaly appear.
 
 You can now open NPeek from the Chrome toolbar.
 
-### Update NPeek
-
-When a new version of NPeek is released, you can update as follows.
-
-1. Open this GitHub repository.
-2. Click **Releases** and then download the latest **.ZIP**.
-2. Extract the downloaded ZIP completely. Do not try to load the ZIP file itself.
-3. Open Chrome (or any Chromium-based browser) and go to **`chrome://extensions`** (or **[YourBrowserName]://extensions**).
-4. Make sure **Developer mode** is switched on.
-5. Remove the existing (old) version of NPeek.
-6. Click **Load unpacked**.
-7. Select the extracted NPeek **folder**. The folder should contain files such as `manifest.json`, `app.html`, `app.js`, and `background.js`.
-8. The new version of NPeek should now appear in your Chrome extensions list. (Pin to toolbar if necessary)
-
-
 ## Keys
 
 A key that has already been bound to another NTSC identity cannot normally be used with a different account. Contact the NPeek administrator if the key was accidentally activated against the wrong account.
@@ -74,7 +59,7 @@ NPeek saves the activated key in Chrome's local extension storage for that Chrom
 
 When a new release is published:
 
-1. Download the latest repository ZIP using **Code → Download ZIP**.
+1. Download the latest repository ZIP.
 2. Extract it.
 3. Copy the new extension files over the existing extracted NPeek folder, keeping the folder at the same location.
 4. Open **`chrome://extensions`** and click **Reload** on the NPeek card.
