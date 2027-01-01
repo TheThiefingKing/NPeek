@@ -10,7 +10,7 @@ NPeek is a Chrome extension that helps NTSC students review their test performan
 - **Overview:** Review marks, percentages, ranks and other attempt summaries.
 - **Question explorer:** Inspect questions, answers, outcomes and subject groupings.
 - **Performance graphs (Pro):** Explore historical performance and subject-level trends.
-- **Test comparison (Pro):** Compare two attempts, with the later attempt assigned to B automatically.
+- **Test comparison (Pro):** Compare two attempts.
 - **Downloads (Pro):** Export supported catalogue, attempt and question data.
 
 ## Requirements
@@ -22,15 +22,15 @@ NPeek is a Chrome extension that helps NTSC students review their test performan
 
 ## Install NPeek from this GitHub repository
 
-NPeek is distributed here as source files because it is not being installed from the Chrome Web Store. You will need to load the extension once through Chrome's Developer mode.
+NPeek is distributed here as source files because it is not being installed from the Chrome Web Store. You will need to load the extension once through Chrome's (or a Chromium-based browser's) Developer mode.
 
 1. Open this GitHub repository.
 2. Click **Releases** and then download the latest **.ZIP**.
 3. Extract the downloaded ZIP completely. Do not try to load the ZIP file itself.
-4. Open Chrome and go to **`chrome://extensions`**. (or **[YourBrowserName]://extensions**)
+4. Open Chrome (or any Chromium-based browser) and go to **`chrome://extensions`** (or **[YourBrowserName]://extensions**).
 5. Turn on **Developer mode** using the switch near the top-right corner.
 6. Click **Load unpacked**.
-7. Select the extracted NPeek **folder** that contains `manifest.json` directly inside it. The folder should contain files such as `manifest.json`, `app.html`, `app.js`, `background.js` and `license-config.js`.
+7. Select the extracted NPeek **folder**. The folder should contain files such as `manifest.json`, `app.html`, `app.js`, and `background.js`.
 8. NPeek should now appear in your Chrome extensions list.
 
 ### Pin NPeek to the toolbar
@@ -41,6 +41,21 @@ You might have to pin NPeek to your toolbar if it does not automaticaly appear.
 3. Click the pin icon beside it.
 
 You can now open NPeek from the Chrome toolbar.
+
+### Update NPeek
+
+When a new version of NPeek is released, you can update as follows.
+
+1. Open this GitHub repository.
+2. Click **Releases** and then download the latest **.ZIP**.
+2. Extract the downloaded ZIP completely. Do not try to load the ZIP file itself.
+3. Open Chrome (or any Chromium-based browser) and go to **`chrome://extensions`** (or **[YourBrowserName]://extensions**).
+4. Make sure **Developer mode** is switched on.
+5. Remove the existing (old) version of NPeek.
+6. Click **Load unpacked**.
+7. Select the extracted NPeek **folder**. The folder should contain files such as `manifest.json`, `app.html`, `app.js`, and `background.js`.
+8. The new version of NPeek should now appear in your Chrome extensions list. (Pin to toolbar if necessary)
+
 
 ## Keys
 
