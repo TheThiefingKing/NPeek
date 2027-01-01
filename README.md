@@ -1,4 +1,5 @@
-# NPeek v1.5.0w
+# NPeek v1.5.0
+by 🗡️
 
 NPeek is a Chrome extension that helps NTSC students review their test performance, explore questions, compare attempts and track progress over time.
 
