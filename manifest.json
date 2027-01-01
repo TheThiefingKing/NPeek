@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "NPeek",
+  "version": "1.5.0",
+  "description": "v1.5.0w",
+  "permissions": ["tabs", "scripting", "storage"],
+  "host_permissions": [
+    "https://ntsc.narayanatalent.com/*",
+    "https://script.google.com/*",
+    "https://script.googleusercontent.com/*"
+  ],
+  "action": {
+    "default_title": "Open NPeek"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
